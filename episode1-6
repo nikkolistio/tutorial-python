@@ -1,0 +1,130 @@
+"""
+# variable adalah tempat menyimpan data
+# '=' adalah operator assignment
+# value adalah data yang disimpan di variable
+
+# kegiatan / assigment nilai variable
+a = 10
+x = 5
+panjang = 1000
+
+# ini adalah pemanggilan pertama
+print("nilai a =", a)
+print("nilai x =", x)
+print("nilai panjang =", panjang)
+
+# penamaan
+nilai_y = 15 # dengan menggunakan underscore
+juta10 = 10000000 # dengan menggunakan angka di belakang
+nilaiZ = 18.2 # dengan menggunakan huruf kapital di belakang
+
+# pemanggilan kedua
+print("nilai a =", a)
+a = 7
+print("nilai a =", a)
+
+# assignment indirect
+b = a
+print("nilai b =", b)
+
+"""
+
+"""print("==================================")
+print("===== tipe data variable =========")
+
+# tipe data variable
+
+# tipe data integer (angka satuan)
+
+data_integer = 1
+print("data : ", data_integer)
+print("data :", data_integer, ",bertipe :", type(data_integer))
+
+
+# tipe data float (angka desimal), yang ada komanya
+data_float = 1.5
+print("data : ", data_float)
+print("data :", data_float, ",bertipe :", type(data_float))
+
+# tipe data string (teks), yang ada kutipnya
+data_string = "ini tipe data string 100"
+print("data : ", data_string)
+print("data :", data_string, ",bertipe :", type(data_string))
+
+# tipe data boolean (True/False)
+data_boolean = True
+print("data : ", data_boolean)
+print("data :", data_boolean, ",bertipe :", type(data_boolean))
+
+
+## tipe data kompleks
+
+#bilangan kompleks
+data_complex = complex(5,6)
+print("data : ", data_complex)
+print("data :", data_complex, ",bertipe :", type(data_complex))
+
+
+# tipe data dari bahasa C
+
+from ctypes import c_double
+data_c_double = c_double(10.5)
+print("data : ", data_c_double)
+print("data :", data_c_double, ",bertipe :", type(data_c_double))
+"""
+
+
+# kita belajar casting
+# merubah dari satu tipe data ke tipe data lain
+# tipe data = int, float, str, bool
+
+## ini adalah integer
+
+print("=============INTEGER===============")
+data_int = 0
+print("data : ", data_int, ", type : ", type(data_int))
+
+data_float = float(data_int)
+print("data : ", data_float, ", type : ", type(data_float)) 
+data_str = str(data_int)
+print("data : ", data_str, ", type : ", type(data_str))
+data_bool = bool(data_int) # akan false jika 0
+print("data : ", data_bool, ", type : ", type(data_bool))
+
+print("=============FLOAT===============")
+## FLOAT
+data_float = 18.5
+print("data : ", data_float, ", type : ", type(data_float))
+
+data_int = int(data_float) # akan dibulatkan ke bawah
+print("data : ", data_int, ", type : ", type(data_int))
+data_str = str(data_float)
+print("data : ", data_str, ", type : ", type(data_str))
+data_bool = bool(data_float) # akan false jika 0.0
+print("data : ", data_bool, ", type : ", type(data_bool))
+
+print("=============BOOLEAN===============")
+## BOOLEAN
+data_bool = True
+print("data : ", data_bool, ", type : ", type(data_bool))
+
+data_int = int(data_bool)
+print("data : ", data_int, ", type : ", type(data_int))
+data_str = str(data_bool)
+print("data : ", data_str, ", type : ", type(data_str))
+data_float = float(data_bool)
+print("data : ", data_float, ", type : ", type(data_float))
+
+
+print("=============STRING===============")
+## STRING
+data_str = "1000"
+print("data : ", data_str, ", type : ", type(data_str))
+
+data_int = int(data_str) # string harus angka
+print("data : ", data_int, ", type : ", type(data_int))
+data_float = float(data_str) # string harus angka
+print("data : ", data_float, ", type : ", type(data_float))
+data_bool = bool(data_str) # false jika string kosong
+print("data : ", data_bool, ", type : ", type(data_bool))
+
