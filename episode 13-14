@@ -1,0 +1,127 @@
+# # episode operator bitwise, operasi biner
+
+# a = 9
+# b = 5
+
+# # bitwise OR (|)
+# c = a | b
+# print("nilai : ", a, ", binari :", format(a,"08b"))
+# print("nilai : ", b, ", binari :", format(b,"08b"))
+# print("-------------------------------- (|)")
+# print("nilai : ", c, ", binari :", format(c,"08b"))
+# print("\n")
+# # bitwise AND (&)
+# d = a & b
+# print("nilai : ", a, ", binari :", format(a,"08b"))
+# print("nilai : ", b, ", binari :", format(b,"08b"))
+# print("-------------------------------- (&)")
+# print("nilai : ", d, ", binari :", format(d,"08b"))
+# print("\n")
+# # bitwise XOR (^)
+# e = a ^ b
+# print("nilai : ", a, ", binari :", format(a,"08b"))
+# print("nilai : ", b, ", binari :", format(b,"08b"))
+# print("-------------------------------- (^)")
+# print("nilai : ", e, ", binari :", format(e,"08b"))
+# print("\n")
+# # bitwise NOT (~)
+# f = ~a
+# print("nilai : ", a, ", binari :", format(a,"08b"))
+# print("-------------------------------- (~)")
+# print("nilai : ", f, ", binari :", format(f,"08b"))
+# print("\n")
+
+# # shifting
+# # shift right (>>)
+# g = a >> 2
+# print("nilai : ", a, ", binari :", format(a,"08b"))
+# print("-------------------------------- (>>)")
+# print("nilai : ", g, ", binari :", format(g,"08b"))
+# print("\n")
+
+# # left shift (<<)
+# h = a << 2
+# print("nilai : ", a, ", binari :", format(a,"08b"))
+# print("-------------------------------- (<<)")
+# print("nilai : ", h, ", binari :", format(h,"08b"))
+# print("\n")
+
+# Episode 14 
+# operasi yang dapat dilakukan dengan penyingkatan
+# operasi ditambah dengan assignment
+
+
+a = 5 # ini adalah assignment biasa
+print("nilai a : ", a)
+
+a += 1 # ini adalah assignment ditambah. ini sama dengan a = a + 1
+print("nilai a += 1 = ", a)
+
+a -= 2 # ini adalah assignment dikurangi. ini sama dengan a = a - 2
+print("nilai a -= 2 = ", a)
+
+a *= 5 # ini adalah assignment dikali. ini sama dengan a = a * 5
+print("nilai a *= 5 = ", a)
+
+a /= 2 # ini adalah assignment dibagi. ini sama dengan a = a / 2
+print("nilai a /= 2 = ", a)
+
+b = 10
+print("\nnilai b : ", b)
+
+# modulus dan floor division
+b %= 3 # ini adalah assignment modulus. ini sama dengan b = b % 3
+print("nilai b %= 3 = ", b)
+
+b = 10
+print("\nnilai b : ", b)
+b //= 3 # ini adalah assignment floor division. ini sama dengan b = b // 3
+print("nilai b //= 3 = ", b)
+
+# ini adalah pangkat atau eksponen. ini sama dengan a = a ** 3
+a = 5
+print("\nnilai a : ", a)
+a **= 3 # ini adalah assignment pangkat. ini sama dengan a = a ** 3
+print("nilai a **= 3 = ", a)
+
+# operasi bitwise dengan assignment
+# OR
+c = True
+print("\nnilai c : ", c)
+c |= False
+print("nilai c |= False = ", c)
+c = False
+print("nilai c : ", c)
+c |= False
+print("nilai c |= False = ", c)
+
+# AND
+c = True
+print("\nnilai c : ", c)
+c &= False
+print("nilai c &= False = ", c)
+c = False
+print("nilai c : ", c)
+c &= False
+print("nilai c &= False = ", c)
+
+# XOR
+c = True
+print("\nnilai c : ", c)
+c ^= False
+print("nilai c ^= False = ", c)
+c = False
+print("nilai c : ", c)
+c ^= False
+print("nilai c ^= False = ", c)
+c ^= True
+print("nilai c ^= True = ", c)
+
+# shift right dan shift left
+d = 0b0100
+print("\nnilai d : ", format(d, "04b"))
+d >>= 2
+print("nilai d >> 2 : ", format(d, "04b"))
+d <<= 1
+print("nilai d << 1 : ", format(d, "04b"))
+
