@@ -1,0 +1,301 @@
+# # Episode 8 input user
+
+# # data yang di masukan pasti akan bertipe string
+# data = input("masukan data string: ")
+# print("data :", data, ", bertipe :", type(data))
+
+# # jika ingin mengambil integer maka harus di konversi terlebih dahulu
+# angka = int(input("masukan angka integer: "))
+# angka = float(input("masukan angka float: "))
+# print("data :", angka, ", bertipe :", type(angka))
+
+
+# biner = bool(int(input("masukan nilai boolean (0/1) : ")))
+# print("data = ", biner, "bertipe = ",type(biner))
+
+
+
+# # Episode 9 Aritmatika
+# # operasi tambah +
+# a = 10
+# b = 3
+# hasil = a + b
+# print(a, "+", b, "=", hasil)
+
+# # operasi pengurangan -
+# hasil = a - b
+# print(a, "-", b, "=", hasil)
+
+# # operasi perkalian *
+# hasil = a * b
+# print(a, "*", b, "=", hasil)
+
+# # operasi pembagian /
+# hasil = a / b
+# print(a, "/", b, "=", hasil)
+
+# # operasi eksponen (pangkat) **
+# hasil = a ** b
+# print(a, "**", b, "=", hasil)
+
+# # operasi modulus (sisa pembagian) %
+# hasil = a % b
+# print(a, "%", b, "=", hasil)
+
+# # operasi floor division (pembagian bulat) //
+# hasil = a // b
+# print(a, "//", b, "=", hasil)
+
+
+# # prioritas operasi, operational precedence
+# x = 3
+# y = 2
+# z = 4
+
+# hasil = x + y * z ** y // x % y - z
+# print("hasil = ", x, "+", y, "*", z, "**", y, "//", x, "%", y, "-", z, "=", hasil)
+
+# hasil = x + y * z
+# print("hasil = ", x, "+", y, "*", z, "=", hasil)
+
+# hasil = (x + y) * z
+# print("hasil = ", "(", x, "+", y, ")", "*", z, "=", hasil)
+
+# '''
+# 1. () kurung
+# 2. ** eksponen
+# 3. *, /, //, % perkalian, pembagian, floor division, modulus
+# 4. +, - penjumlahan, pengurangan
+# '''
+
+
+# # Episode 9 latihan konversi satuan temperature
+
+# # program konversi suhu celcius ke satuan lain
+# celcius = float(input("masukan suhu dalam celcius: ")) 
+# print("suhu adalah", celcius, "celcius")
+
+# # reamur
+# reamur = (4/5) * celcius
+# print("suhu dalam reamur adalah", reamur, "reamur")
+
+# # fahrenheit
+# fahrenheit = (9/5) * celcius + 32
+# print("suhu dalam fahrenheit adalah", fahrenheit, "fahrenheit")
+
+# # kelvin
+# kelvin = celcius + 273
+# print("suhu dalam kelvin adalah", kelvin, "kelvin")
+
+# ## fahrenheit to kelvin
+# # Fahrenheit to celcius
+# fahrenheit = float(input("masukan suhu dalam fahrenheit: "))
+# f_celcius = (5/9) * (fahrenheit - 32)
+# print("suhu dalam celcius adalah", f_celcius, "celcius")
+# # celcius to kelvin
+# kelvin = f_celcius + 273
+# print("suhu dalam kelvin adalah", kelvin, "kelvin")
+
+# ## kelvin to fahrenheit
+# # kelvin to celcius
+# kelvin = float(input("masukan suhu dalam kelvin: "))
+# k_celcius = kelvin - 273
+# print("suhu dalam celcius adalah", k_celcius, "celcius")
+# # celcius to fahrenheit
+# fahrenheit = (9/5) * k_celcius + 32
+# print("suhu dalam fahrenheit adalah", fahrenheit, "fahrenheit")
+
+
+# # Episode 10 operasi komparasi
+# # setiap hasil dari operasi komparasi adalah boolean (True/False)
+# # <, >, <=, >=, ==, !=, is, is not, in, not in
+
+# a = 10
+# b = 3
+
+# print("==== lebih besar dari (>) ====")
+# hasil = a > b
+# print(a, ">", b, "=", hasil)
+# hasil = a > 10
+# print(a, ">", 10, "=", hasil)
+
+# print("==== kurang dari (<) ====")
+# hasil = a < b
+# print(a, "<", b, "=", hasil)
+# hasil = a < 10
+# print(a, "<", 10, "=", hasil)
+
+# print("==== lebih dari sama dengan (<=) ====")
+# hasil = a <= b
+# print(a, "<=", b, "=", hasil)
+# hasil = a <= 10
+# print(a, "<=", 10, "=", hasil)
+
+# print("==== lebih dari sama dengan (>=) ====")
+# hasil = a >= b
+# print(a, ">=", b, "=", hasil)
+
+# print("==== sama dengan (==) ====")
+# hasil = a == 10
+# print(a, "==", 10, "=", hasil)
+
+# print("==== tidak sama dengan (!=) ====")
+# hasil = a != b
+# print(a, "!=", b, "=", hasil)
+
+# # is sebagai komparasi object identity
+# x = 5 # ini adalah assignment membuat object
+# y = 5 # ini adalah assignment membuat object
+
+# print('nilai x =', x, ', id =', hex(id(x)))
+# print('nilai y =', y, ', id =', hex(id(y)))
+# hasil = x is y
+# print('x is y =', hasil)
+
+
+# # Episode 11 operasi logika boolean
+
+
+# # NOT
+# print("==== not ====")
+# a = True
+# c = not a
+# print("data a =", a)
+# print("----------")
+# print("data c =", c)
+
+
+# # OR (jika salah satu True maka hasilnya True)
+# print("==== OR ====")
+# a = True
+# b = True
+# c = a or b
+# print (a, "or", b, "=", c)
+# a = True
+# b = False
+# c = a or b
+# print (a, "or", b, "=", c)
+# a = False
+# b = True
+# c = a or b
+# print (a, "or", b, "=", c)
+# a = False
+# b = False
+# c = a or b
+# print (a, "or", b, "=", c)
+
+
+# # AND (jika salah satu false maka hasilnya false)
+# print("==== AND ====")
+# a = True
+# b = True
+# c = a and b
+# print (a, "and", b, "=", c)
+# a = True
+# b = False
+# c = a and b
+# print (a, "and", b, "=", c)
+# a = False
+# b = True
+# c = a and b
+# print (a, "and", b, "=", c)
+# a = False
+# b = False
+# c = a and b
+# print (a, "and", b, "=", c)
+
+# # XOR (jika salah satu True maka hasilnya True, jika keduanya True maka hasilnya False)
+# print("==== XOR ====")
+# a = True
+# b = True
+# c = a ^ b
+# print (a, "xor", b, "=", c)
+# a = True
+# b = False
+# c = a ^ b
+# print (a, "xor", b, "=", c)
+# a = False
+# b = True
+# c = a ^ b
+# print (a, "xor", b, "=", c)
+# a = False
+# b = False
+# c = a ^ b
+# print (a, "xor", b, "=", c)
+
+
+
+# # Episode 12 latihan logika dan komparasi
+
+# # membuat gabungan area rentang dari nilai
+
+# # +++++3-----10+++++
+# # contoh kasus gabungan area rentang dari nilai, dimana nilai yang di masukan harus kurang dari 3 atau lebih dari 10
+
+# input_user = float(input("masukan angka yang bernilai kurang dari 3 atau lebih dari 10\n: "))  
+
+# # kondisi kurang dari 3
+# isKurangDari3 = input_user < 3
+# print("kurang dari 3 =", isKurangDari3)
+
+# # kondisi lebih dari 10
+# isLebihDari10 = input_user > 10
+# print("lebih dari 10 =", isLebihDari10)
+
+# isCorrect = isKurangDari3 or isLebihDari10
+# print("angka yang anda masukan =", input_user, ", apakah sesuai =", isCorrect)
+
+
+# print("==============")
+# # ------3+++++10------
+# # contoh kasus irisan area rentang dari nilai, dimana nilai yang di masukan harus lebih dari 3 dan kurang dari 10
+
+# input_user = float(input("masukan angka yang bernilai lebih dari 3 dan kurang dari 10\n: "))
+
+# # kondisi lebih dari 3
+# isLebihDari3 = input_user > 3
+# print("lebih dari 3 =", isLebihDari3)
+
+# #kondisi kurang dari 10
+# isKurangDari10 = input_user < 10
+# print("kurang dari 10 =", isKurangDari10)
+
+
+# isCorrect = isLebihDari3 and isKurangDari10
+# print("angka yang anda masukan =", input_user, ", apakah sesuai =", isCorrect)
+
+
+print(" =====  PR  =====")
+
+# 1. ----0+++++5-----8+++++11-----
+
+inputUser = float(input("masukan angka > 0 DAN < 5 ATAU > 8 DAN < 11\n: "))
+
+isLebihDari0 = inputUser > 0
+isKurangDari5 = inputUser < 5
+isLebihDari8 = inputUser > 8
+isKurangDari11 = inputUser < 11
+print("lebih dari 0 =", isLebihDari0)
+print("kurang dari 5 =", isKurangDari5)
+print("lebih dari 8 =", isLebihDari8)
+print("kurang dari 11 =", isKurangDari11)
+
+isCorrect = (isLebihDari0 and isKurangDari5) or (isLebihDari8 and isKurangDari11)
+print("angka yang anda masukan =", inputUser, ", apakah sesuai =", isCorrect)
+
+print("==============")
+# 2. +++++0-----5+++++8-----11+++++
+
+inputUser = float(input("masukan angka < 0 ATAU > 5 DAN < 8 ATAU > 11\n: "))
+
+isKurangDari0 = inputUser < 0
+isLebihDari5 = inputUser > 5
+isKurangDari8 = inputUser < 8
+isLebihDari11 = inputUser > 11
+print("kurang dari 0 =", isKurangDari0)
+print("lebih dari 5 =", isLebihDari5)
+print("kurang dari 8 =", isKurangDari8)
+print("lebih dari 11 =", isLebihDari11)
+
+isCorrect = isKurangDari0 or (isLebihDari5 and isKurangDari8) or isLebihDari11
+print("angka yang anda masukan =", inputUser, ", apakah sesuai =", isCorrect)
