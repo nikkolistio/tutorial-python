@@ -1,0 +1,151 @@
+  # # Episode 18
+
+# # Format Strings
+
+# # contoh generic
+# nama = "naira"
+# format_str = f"Hello, {nama}!"
+# print(format_str)  # Output: Hello, naira!
+
+# # boolean
+# boolean = True
+# format_str = f"boolean = {boolean}"
+# print(format_str)  # Output: boolean = True
+
+# # angka
+# angka = 2005.5
+# format_str = f"angka = {angka}"
+# print(format_str)  # Output: angka = 2005.5
+
+# # bilangan bulat
+# angka = 15
+# format_str = f"bilangan bulat = {angka:d}"
+# print(format_str)
+
+# # bilangan dengan ordo ribuan
+# angka = 2000
+# format_str = f"ribuan = {angka:,}"
+# print(format_str)
+
+# # bilangan desimal
+# angka = 2005.54321
+# format_str = f"desimal = {angka:.3f}"
+# print(format_str)
+
+# # menampilkan leading zero
+# angka = 2005.54321
+# format_str = f"desimal = {angka:010.3f}" # f untuk FLOAT
+# print(format_str)
+
+# # menampilkan tanda + atau -
+# angka_minus = -10
+# angka_plus = 10
+# format_minus = f"angka_minus = {angka_minus:+d}" # d unutk Desimal
+# format_plus = f"angka_plus = {angka_plus:+d}"
+# print(format_minus)
+# print(format_plus)
+
+# # memformat persen
+# persentase = 0.045
+# format_persen = f"persentase {persentase:.2%}"
+# print(format_persen)
+
+# # melakukan operasi aritmatika didalam placeholder
+# harga = 50000
+# jumlah = 5
+# format_string = f"harga = Rp. {harga*jumlah:,}"
+# print(format_string)
+
+# # format angka lain (binary, octal, hexadecimal)
+# angka = 255
+# format_binary = f"binary = {bin(angka)}"
+# format_octal = f"octal = {oct(angka)}"
+# format_hex = f"hex = {hex(angka)}"
+
+# print(format_binary)
+# print(format_octal)
+# print(format_hex)
+
+
+# # Episode 19 width and multiline
+
+# # Data
+# data_nama = "naira sofia"
+# data_umur = 18
+# data_tinggi = 80
+# data_nomor_sepatu = 2
+
+# # string standart
+# data_string = f"nama = {data_nama}, umur = {data_umur}, tinggi = {data_tinggi}, nomor sepatu = {data_nomor_sepatu}"
+# print(5*"="+"Data String"+5*"=")
+# print(data_string)
+
+# # string multiline dengan 'enter' (new line)
+# data_string = f"nama = {data_nama}, \numur = {data_umur}, \ntinggi = {data_tinggi}, \nnomor sepatu = {data_nomor_sepatu}"
+# print(5*"="+"Data String"+5*"=")
+# print(data_string)
+
+# # string multiline (kutip tripel)
+# data_string = f"""
+# nama = {data_nama}
+# umur = {data_umur}
+# sepatu = {data_nomor_sepatu}
+
+# """
+# print(5*"="+"Data String"+5*"=")
+# print(data_string)
+
+# # mengatur lebar
+# data_string = f"""
+# nama   = {data_nama}
+# nama   = {data_nama:>5}
+# umur   = {data_umur:>5}
+# sepatu = {data_nomor_sepatu:>5}
+
+# """
+# print(5*"="+"Data String"+5*"=")
+# print(data_string)
+
+
+
+# # Episode 20 - Date and time
+import datetime as dt
+
+# hari_ini = dt.date.today()
+
+# print(hari_ini)
+# print(f"hari ini adalah hari = {hari_ini:%A}")
+
+# tanggal = dt.date(1995,1,15)
+# print(tanggal)
+# print(f"hari ini adalah hari = {tanggal:%A}")
+
+
+# print(5*"="+"Tanggal Lahir"+5*"=")
+# print("Silahkan masukan tanggal, bulan, dan tahun")
+# tanggal = int(input("tanggal \t:"))
+# bulan = int(input("bulan \t\t:"))
+# tahun = int(input("tahun \t\t:"))
+
+# tanggal_lahir = dt.date(tahun,bulan,tanggal)
+# print(f"tanggal lahir anda adalah :{tanggal_lahir}")
+# print(f"harinya adalah : {tanggal_lahir:%A}" )
+
+
+# print(5*"="+"Cek Umur"+5*"=")
+# hari_ini = dt.date.today()
+# print(f"hari ini tanggal :{hari_ini}")
+# umur_hari = hari_ini - tanggal_lahir
+# umur_tahun = umur_hari.days // 365
+# umur_bulan_sisa = (umur_hari.days % 365) // 30
+
+# print(f"harinya adalah : {tanggal_lahir:%A}" )
+# print(f"umur anda sekarang adalah : {umur_tahun} tahun, {umur_bulan_sisa} bulan")
+
+print(5*"="+"Cek Deadline"+5*"=")
+hari_ini = dt.datetime.now()
+deadline = dt.datetime(2027, 1, 15, 8, 00)
+print(f"sekarang : {deadline}")
+
+sisa_waktu = deadline - hari_ini
+print(f"sisa waktu deadline adalah : {sisa_waktu}")
