@@ -1,0 +1,193 @@
+# # Episode 14
+
+# data = "ini adalah string"
+# print(data)
+# print(type(data))
+
+# # 1. cara membuat string
+# """
+#     1. dengan menggunakan single quote (')
+#     2. dengan menggunakan double quote (")
+#     3. menggunakan tanda
+# """
+
+# data = 'ini adalah string'
+# print(data)
+# data = "ini adalah hari jum'at"
+# print(data)
+# # tanda backlash (\) digunakan untuk menghindari karakter khusus
+# print('mari shalat jum\'at')
+# print('g\'day, ins\'it it?')
+# print("C:\\user\\Documents\\")
+
+# # tab
+# print("selamat\t\t\tdatang")
+
+# # backspace
+# print("selamat\bdatang")
+
+# # newline
+# print("baris satu\n baris kedua") # LF (line feed)
+# print("baris pertama.\rbaris ketiga") # CR (carriage return)
+# print("baris pertama. \r\n baris keempat") # CRLF (carriage return line feed)
+
+# # 3. String literal
+# # hati hati
+# print("C:\new folder") # akan error karena \n dianggap sebagai newline
+# #mengguanakan raw string
+# print(r"C:\new folder") # dengan menambahkan r di depan string, maka akan dianggap sebagai raw string
+
+# # multiple line string literal
+# print("""
+# nama : wowo
+# kelas : 12
+# """)
+
+# # multiline literal string dan RAW
+# print(r"""
+# nama : wowo
+# kelas : 12 \ A
+# web : www.wowo.com
+# """)
+
+# # Episode 15 operasi dan manipulasi string
+
+# # 1. menyambung string (concatenate)
+# nama_depan = "Naira"
+# nama_tengah = "Sofia"
+# nama_belakang = "Rizwi"
+
+# nama_lengkap = nama_depan + " " + nama_tengah + " " + nama_belakang
+# print(nama_lengkap)
+
+# # 2. menghitung panjang string
+# panjang = len(nama_lengkap)
+# print("Panjang string:", panjang)
+
+# # 3. operator untuk string
+
+# # mengecek apakah ada komponen char di dalam string
+# d = "naira"
+# status = d in nama_lengkap
+# print(d + " ada di dalam " + nama_lengkap + " : " + str(status))
+
+# d = "Naira"
+# status = d in nama_lengkap
+# print(d + " ada di dalam " + nama_lengkap + " : " + str(status))
+
+# d = "naira"
+# status = d not in nama_lengkap
+# print(d + " tidak ada di dalam " + nama_lengkap + " : " + str(status))
+
+# # mengulang string
+# print("ha"*10)
+# print(10*"wk")
+
+# # indexing
+# print("index ke-0:", nama_lengkap[0])
+# print("index ke-6:", nama_lengkap[6])
+# print("index ke-(-2):", nama_lengkap[-2])
+# print("index ke-(0-4):", nama_lengkap[0:5])
+# print("index ke-(6-10):", nama_lengkap[6:11])
+# print("index ke-(0,2,4,6,8,10):", nama_lengkap[0:11:2])
+
+# # item paling kecil
+# print("paling kecil:", min(nama_lengkap))
+# # item paling besar
+# print("paling besar:", max(nama_lengkap))
+
+# ascii_code = ord("z")
+# print("ASCII code untuk z:", ascii_code)
+# data = 117
+# print("char untuk ASCII code 117:", chr(data))
+
+# # operator dalam bentuk method
+# data = "naira sofia rizwi"
+# jumlah = data.count("i")
+# print("jumlah i pada " + data + ":", jumlah)
+
+
+# part 2 Operator dalam bentuk method
+
+## merubah case dari string
+
+# merubah semua menjadi huruf besar
+salam = "Assalamu'alaikum"
+print("normal:", salam)
+salam = salam.upper()
+print("upper:", salam)
+
+# merubah semua menjadi huruf kecil
+alay = "KaMu SanGat bAiK"
+print("normal:", alay)
+alay = alay.lower()
+print("lower:", alay)
+
+## pengecekan dengan isX method
+# contoh untuk pengecekan lower case
+
+salam = "assalamu'alaikum"
+apakah_lower = salam.islower()
+print(salam, "is lower:", apakah_lower)
+apakah_upper = salam.isupper()
+print(salam, "is upper:", apakah_upper)
+
+# is alpha() untuk mengecek apakah semua karakter adalah huruf
+data = "naira"
+apakah_alpha = data.isalpha()
+print(data, "is alpha:", apakah_alpha)
+# is alphanumeric() untuk mengecek apakah semua karakter adalah huruf dan angka
+data = "naira123"
+apakah_alphanumeric = data.isalnum()
+print(data, "is alphanumeric:", apakah_alphanumeric)
+# is decimal() untuk mengecek apakah semua karakter adalah angka
+data = "123456"
+apakah_decimal = data.isdecimal()
+print(data, "is decimal:", apakah_decimal)
+# is space() untuk mengecek apakah semua karakter adalah spasi, spasi tab, newline (\n) dan return (\r)
+data = "   "
+apakah_space = data.isspace()
+print(data, "is space:", apakah_space)
+# is title() untuk mengecek apakah semua kata diawali dengan huruf besar
+data = "Naira Sofia Rizwi"
+apakah_title = data.istitle()
+print(data, "is title:", apakah_title)
+
+## ngecek komponen startswith() dan endswith()
+data = "naira sofia rizwi"
+apakah_start = data.startswith("naira")
+print(data, "starts with naira:", apakah_start)
+apakah_end = data.endswith("rizwi")
+print(data, "ends with rizwi:", apakah_end)
+
+
+cek_start = "Naira Sofia Rizwi".startswith("Naira")
+print("Naira Sofia Rizwi starts with Naira:", cek_start)
+cek_end = "Naira Sofia Rizwi".endswith("rizwi")
+print("Naira Sofia Rizwi ends with rizwi:", cek_end)
+
+print("\ln")
+# penggabungan komponen string dengan join() split()
+pisah = ['naira', 'sofia', 'rizwi']
+gabung = ' '.join(pisah)
+print("gabung:", gabung)
+gabung = ' sayang '.join(pisah)
+print("gabung:", gabung)
+
+gabung = "naira sayang sofia sayang rizwi".split('sayang')
+print("gabung:", gabung)
+
+# alokasi karakter dengan rjust() ljust() center()
+
+kanan = "kanan".rjust(10)
+print("'" + kanan + "'")
+
+kiri = "kiri".ljust(10)
+print("'" + kiri + "'")
+
+tengah = "tengah".center(20,"-")
+print("'" + tengah + "'")
+
+# kebalikannya strip() rstrip() lstrip()
+tengah = tengah.strip("-") # menghilangkan karakter - di kiri dan kanan
+print("'" + tengah + "'")
